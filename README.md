@@ -1,24 +1,25 @@
-# Istanbul & Izmir Taxi Game
+# Türkiye Taxi Game: Istanbul & Izmir
 
-An early-stage open-source taxi game concept set in Istanbul and Izmir, Türkiye.
+An early-stage open-source taxi driving and management game concept set in Türkiye, featuring Istanbul and Izmir.
 
-## The Idea
+## About the Game
 
-Build a taxi-driving and management game inspired by two of Türkiye’s most distinctive cities. Players will be able to choose how they handle taxi jobs: get behind the wheel and drive themselves, or hire a driver and send them to do the job.
+In this game, players will experience taxi work in two cities in Türkiye: Istanbul and Izmir. The idea is to let players choose how they want to handle each job. They can drive the taxi themselves, pick up passengers, and take them to their destinations, or hire a driver and send that employee to complete the job.
 
-The goal is to combine the fun of driving around the city with the choices involved in managing taxi work. The game is currently a concept; no playable version has been built yet.
+The game is planned to combine hands-on taxi driving with simple business management. Players will be able to decide whether they want to spend their time on the road or manage their taxi work by assigning jobs to a driver. The cities will provide the setting for these different ways of playing.
 
-## Planned Features
+## Planned Gameplay
 
-- Settings inspired by Istanbul and Izmir
-- The option to drive the taxi yourself
-- The option to hire a driver and assign them taxi jobs
-- A mix of driving and taxi-business management gameplay
+- Play in settings inspired by Istanbul and Izmir, Türkiye
+- Drive the taxi yourself and take passengers to their destinations
+- Hire a driver and send them to do taxi jobs instead
+- Choose between driving personally and managing jobs through an employee
+- Explore a taxi-driving and management style of gameplay
 
 ## Project Status
 
-This project is at the idea stage. The game engine, detailed mechanics, and development roadmap have not been decided yet.
+This project is currently at the concept stage. The game has not been built yet, and its engine, detailed mechanics, and development plan have not been decided.
 
 ## Contributions
 
-Ideas, feedback, and contributions may be welcome as the project takes shape.
+Ideas, feedback, and contributions may be welcome as the project develops.
