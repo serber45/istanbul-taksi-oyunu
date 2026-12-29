@@ -1,22 +1,24 @@
-# Istanbul Taxi Game
+# Istanbul & Izmir Taxi Game
 
-An early-stage open-source game concept set in Istanbul.
+An early-stage open-source taxi game concept set in Istanbul and Izmir, Türkiye.
 
-## Status
+## The Idea
 
-The game has not been built yet. This repository currently documents the idea and planned direction.
+Build a taxi-driving and management game inspired by two of Türkiye’s most distinctive cities. Players will be able to choose how they handle taxi jobs: get behind the wheel and drive themselves, or hire a driver and send them to do the job.
 
-## Goal
+The goal is to combine the fun of driving around the city with the choices involved in managing taxi work. The game is currently a concept; no playable version has been built yet.
 
-Create a taxi-driving game inspired by Istanbul, where players can explore the city through the perspective of a taxi driver.
+## Planned Features
 
-## Roadmap
+- Settings inspired by Istanbul and Izmir
+- The option to drive the taxi yourself
+- The option to hire a driver and assign them taxi jobs
+- A mix of driving and taxi-business management gameplay
 
-- Define the core gameplay and scope
-- Choose the game engine and tools
-- Build a small playable prototype
-- Document setup and contribution instructions
+## Project Status
 
-## Contributing
+This project is at the idea stage. The game engine, detailed mechanics, and development roadmap have not been decided yet.
 
-This project is at an early stage. Suggestions and contributions may be welcome as development begins.
+## Contributions
+
+Ideas, feedback, and contributions may be welcome as the project takes shape.
